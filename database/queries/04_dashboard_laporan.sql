@@ -1,4 +1,4 @@
-USE db_perpustakaan;
+USE db_sipustaka;
 Soal 1c: buku populer dengan minimum peminjaman n.
 Ganti 2 sesuai nilai minimum n yang dimasukkan.
 SELECT b.id_buku, b.judul,

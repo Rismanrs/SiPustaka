@@ -1,4 +1,4 @@
-USE db_perpustakaan;
+USE db_sipustaka;
 
 Soal 1a: buku terbit setelah tahun yang dipilih.
 SELECT id_buku, judul, pengarang, penerbit, tahun_terbit, stok

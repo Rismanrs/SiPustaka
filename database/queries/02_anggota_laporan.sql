@@ -1,4 +1,4 @@
-USE db_perpustakaan;
+USE db_sipustaka;
 
 Soal 1d: anggota yang belum pernah meminjam.
 SELECT a.id_anggota, a.nama, a.alamat, a.tgl_daftar

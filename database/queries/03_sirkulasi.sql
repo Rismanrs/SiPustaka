@@ -1,4 +1,4 @@
-USE db_perpustakaan;
+USE db_sipustaka;
 
 Soal 1b: daftar peminjaman yang masih aktif.
 SELECT p.id_pinjam, a.nama, b.judul,
