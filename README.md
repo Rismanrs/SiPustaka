@@ -207,10 +207,10 @@ Aplikasi ini dikembangkan secara berkelompok sebagai bagian dari Final Project m
 **Kelompok:** 5
 
 **Anggota Kelompok:**
-1. [Nama Anggota 1]
-2. [Nama Anggota 2]
-3. [Nama Anggota 3]
-4. [Nama Anggota 4]
+1. Fatwa Nurhikmah
+2. Nikmal Maulina Arba'ani
+3. Amanda Riyadhottul Jannah
+4. Risma Nurus Sa'adah
 
 ## 9. Repository
 
